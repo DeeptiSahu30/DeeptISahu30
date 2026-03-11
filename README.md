@@ -1,58 +1,102 @@
 # Hi 👋, I'm Deepti Sahu
 
-🚀 **Aspiring Data Engineer | Cloud & Big Data Learner**
+🚀 **Aspiring Data Engineer | Machine Learning Enthusiast | Big Data Learner**
 
-I’m passionate about building **scalable data pipelines, processing large datasets, and turning raw data into meaningful insights**. 
-I enjoy working with modern data tools and cloud technologies to solve real-world data problems.
+I’m passionate about building **scalable data pipelines, processing large datasets, and turning raw data into meaningful insights using modern data engineering tools.**
 
 ---
 
 ## 👩‍💻 About Me
 
-*🔭 I’m currently working on **Data Engineering & Machine Learning projects**
-*🌱 I’m currently learning **Apache Spark, Databricks, and Cloud Data Engineering**
-💡 Interested in **Big Data Processing, Data Pipelines, and AI-driven analytics**
-💬 Ask me about **Python, SQL, Databricks, Spark, and Data Engineering concepts**
+🔭 Currently working on **Data Engineering & Machine Learning Projects**
+
+🌱 Currently learning **Apache Spark, Databricks & Cloud Data Engineering**
+
+💡 Interested in **Big Data Processing, Data Pipelines & Data Analytics**
+
+💬 Ask me about **Python, SQL, Spark, Databricks, Azure**
+
 📫 Reach me at **[deeptisahu1305@gmail.com](mailto:deeptisahu1305@gmail.com)**
 
 ---
 
-## 🛠 Tech Stack
+## 🌐 Connect With Me
 
-**Languages**
+[LinkedIn](https://www.linkedin.com)
 
-![Python](https://img.shields.io/badge/Python-blue?logo=python)
-![SQL](https://img.shields.io/badge/SQL-orange?logo=mysql)
+---
 
-**Data Engineering**
+# 🛠 Tech Stack
 
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-orange?logo=apachespark)
-![Databricks](https://img.shields.io/badge/Databricks-red)
+### 💻 Programming
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?logo=mysql\&logoColor=white)
+
+### ⚙️ Data Engineering
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?logo=apachespark\&logoColor=black)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks\&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-blue)
 
-**Cloud**
+### ☁️ Cloud
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-blue?logo=microsoftazure)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?logo=microsoftazure\&logoColor=white)
 
-**Data & ML Libraries**
+### 📊 Data & ML Libraries
 
-![Pandas](https://img.shields.io/badge/Pandas-black?logo=pandas)
-![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-orange?logo=scikit-learn)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy\&logoColor=white)
+![ScikitLearn](https://img.shields.io/badge/ScikitLearn-F7931E?logo=scikit-learn\&logoColor=white)
 
-**Tools**
+### 🧰 Tools
 
-![Git](https://img.shields.io/badge/Git-red?logo=git)
-![Power BI](https://img.shields.io/badge/PowerBI-yellow?logo=powerbi)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker\&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux\&logoColor=black)
 
----
+### 📈 Visualization
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=deeptisahu1305\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=deeptisahu1305\&layout=compact\&theme=tokyonight)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?logo=powerbi\&logoColor=black)
 
 ---
 
-⭐ *Always learning, always building — turning data into impactful solutions.*
+# 📊 GitHub Stats
 
+![Deepti's GitHub stats](https://github-readme-stats.vercel.app/api?username=deeptisahu3020\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=deeptisahu3020\&layout=compact\&theme=tokyonight)
+
+---
+
+# 🔥 GitHub Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=deeptisahu3020\&theme=tokyonight)
+
+---
+
+# 📈 Contribution Graph
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=deeptisahu3020\&theme=tokyo-night)
+
+---
+
+# 🐍 Contribution Snake Animation
+
+![Snake animation](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
+
+---
+
+# 🚀 Featured Projects
+
+### Azure Data Engineering Pipeline
+
+End-to-end data pipeline using **Azure Data Lake, Databricks, Auto Loader, and Delta Live Tables**.
+
+### Music Genre Classification
+
+Deep learning model that predicts **music genres using Mel Spectrograms and CNN architecture**.
+
+---
+
+⭐ **Always learning, always building — transforming data into impactful solutions.**
