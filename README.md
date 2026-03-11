@@ -9,8 +9,8 @@ I enjoy working with modern data tools and cloud technologies to solve real-worl
 
 ## 👩‍💻 About Me
 
-🔭 I’m currently working on **Data Engineering & Machine Learning projects**
-🌱 I’m currently learning **Apache Spark, Databricks, and Cloud Data Engineering**
+*🔭 I’m currently working on **Data Engineering & Machine Learning projects**
+*🌱 I’m currently learning **Apache Spark, Databricks, and Cloud Data Engineering**
 💡 Interested in **Big Data Processing, Data Pipelines, and AI-driven analytics**
 💬 Ask me about **Python, SQL, Databricks, Spark, and Data Engineering concepts**
 📫 Reach me at **[deeptisahu1305@gmail.com](mailto:deeptisahu1305@gmail.com)**
