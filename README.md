@@ -1,6 +1,6 @@
 # Hi 👋, I'm Deepti Sahu
 
-🚀 **Aspiring Data Engineer | Machine Learning Enthusiast | Big Data Learner**
+🚀 **Aspiring Data Engineer | Big Data Learner | Machine Learning Enthusiast**
 
 I’m passionate about building **scalable data pipelines, processing large datasets, and turning raw data into meaningful insights using modern data engineering tools.**
 
@@ -8,7 +8,7 @@ I’m passionate about building **scalable data pipelines, processing large data
 
 ## 👩‍💻 About Me
 
-🔭 Currently working on **Data Engineering & Machine Learning Projects**
+🔭 Currently working on **Data Science Projects**
 
 🌱 Currently learning **Apache Spark, Databricks & Cloud Data Engineering**
 
@@ -58,32 +58,6 @@ I’m passionate about building **scalable data pipelines, processing large data
 ### 📈 Visualization
 
 ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?logo=powerbi\&logoColor=black)
-
----
-
-# 📊 GitHub Stats
-
-![Deepti's GitHub stats](https://github-readme-stats.vercel.app/api?username=deeptisahu3020\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=deeptisahu3020\&layout=compact\&theme=tokyonight)
-
----
-
-# 🔥 GitHub Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=deeptisahu3020\&theme=tokyonight)
-
----
-
-# 📈 Contribution Graph
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=deeptisahu3020\&theme=tokyo-night)
-
----
-
-# 🐍 Contribution Snake Animation
-
-![Snake animation](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
 
 ---
 
