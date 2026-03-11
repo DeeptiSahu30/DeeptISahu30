@@ -22,7 +22,7 @@ I’m passionate about building **scalable data pipelines, processing large data
 
 ## 🌐 Connect With Me
 
-[LinkedIn](https://www.linkedin.com)
+🔗 LinkedIn: https://linkedin.com/in/deeptisahu305
 
 ---
 
